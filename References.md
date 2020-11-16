@@ -7,4 +7,4 @@ Starters
 1. https://github.com/postlight/nodejs-typescript-kit (not an Express generator)
 
 Best Practices:
-https://github.com/goldbergyoni/nodebestpractices
+1. https://github.com/goldbergyoni/nodebestpractices
